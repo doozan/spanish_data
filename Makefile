@@ -355,9 +355,9 @@ $(BUILDDIR)/%.slob: $(BUILDDIR)/%.dictunformat
 >   $(RM) $@
 >   $(PYGLOSSARY) --ui=none $< $@
 
-$(BUILDDIR)/%.ifo: $(BUILDDIR)/%.dictunformat
+$(addprefix $(BUILDDIR)/%.,ifo idx syn dict.dz): $(BUILDDIR)/%.dictunformat
 >   @echo "Making $@..."
->   $(PYGLOSSARY) --ui=none $< $@
+>   $(PYGLOSSARY) --write-options=dictzip=true --ui=none $< $(BUILDDIR)/$*.ifo
 
 
 # Target files
@@ -382,9 +382,9 @@ es_merged_50k.txt: $(BUILDDIR)/es.wordcount
 >   @echo "Making $@..."
 >   awk '$$2 >= CUTOFF {print}; NR==50000 {CUTOFF=$$2}' $< > $@
 
-%.StarDict.zip: $(BUILDDIR)/%.ifo
+%.StarDict.zip: $(addprefix $(BUILDDIR)/%.,ifo idx syn dict.dz)
 >   @echo "Making $@..."
->   $(ZIP) -j $@ $(BUILDDIR)/$*.{ifo,idx,syn,dict.dz}
+>   $(ZIP) -j $@ $<
 
 %.slob.zip: $(BUILDDIR)/%.slob
 >   @echo "Making $@..."
