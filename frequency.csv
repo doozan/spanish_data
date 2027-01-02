@@ -8,7 +8,7 @@ count,spanish,pos,flags,usage
 11309024,y,conj,,11309024:y
 11051605,en,prep,,11051605:en
 10233257,él,pron,,6908748:lo|1845414:le|1070567:él|408528:ellos
-7920799,estar,v,,2627414:está|1122710:estoy|929301:estás|730266:estaba|551731:están|448651:estar|402058:estamos|103610:estaban|102017:esté|95588:estabas|94320:estuvo|84648:estará|58121:estaré|56635:estaría|56560:estábamos|55083:estuve|42900:estés|39511:estuviera|29396:estén|29377:estarás|28773:estáis|28129:estaremos|24610:estarán|24188:estuviste|21324:estan|14683:estuvieron|14350:estemos|13645:estuvimos|12939:estando|12124:estarías|9556:estuvieras|7784:estarían|7718:estaríamos|7034:estuviese|6912:estuvieran|5804:estarlo|3763:estate|3585:estuviéramos|3270:estabais|1918:estéis|1365:estaréis|1194:estuvieses|1182:estuviesen|816:estad|669:estuviésemos|595:estuvisteis|485:estarse|418:estaríais|322:estarte|313:estuvierais|246:estarme|196:estarle|163:estese|130:estaos|103:estava|98:estándolo|83:estuvieseis|82:estarnos|54:estuviere|36:estense|34:estarles|30:estaros|30:stá|28:estarla|23:estuvieren|21:estarlos|15:estavan|10:estala|9:estanos|9:estarlas|8:estauan|7:estuvieres|7:estuviéremos|4:estándose|4:estársele|4:estárselo
+7900827,estar,v,,2627414:está|1122710:estoy|929301:estás|730266:estaba|551731:están|448651:estar|402058:estamos|103610:estaban|102017:esté|95588:estabas|94320:estuvo|84648:estará|58121:estaré|56635:estaría|56560:estábamos|55083:estuve|42900:estés|39511:estuviera|29396:estén|29377:estarás|28773:estáis|28129:estaremos|24610:estarán|24188:estuviste|21324:estan|14683:estuvieron|14350:estemos|13645:estuvimos|12124:estarías|9556:estuvieras|7784:estarían|7718:estaríamos|7034:estuviese|6912:estuvieran|3763:estate|3585:estuviéramos|3270:estabais|1918:estéis|1365:estaréis|1194:estuvieses|1182:estuviesen|669:estuviésemos|595:estuvisteis|485:estarse|418:estaríais|322:estarte|313:estuvierais|246:estarme|163:estese|130:estaos|103:estava|83:estuvieseis|82:estarnos|54:estuviere|36:estense|30:estaros|30:stá|23:estuvieren|15:estavan|8:estauan|7:estuvieres|7:estuviéremos|4:estándose
 7794471,uno,num,,7265404:un|529067:uno
 6560732,haber,v,,1452267:ha|1179228:hay|879341:he|512587:había|507560:has|478219:han|283752:haber|236016:hemos|135257:haya|135227:hubiera|97608:habría|81143:habían|80772:habrá|63942:hubo|31231:habéis|30164:hubiese|29987:hayas|28511:haberlo|26295:habías|25760:hayan|23309:habido|21559:haberte|19860:hubieras|18345:habíamos|17550:haberme|17257:hubieran|15824:haberse|11638:habrían|11221:haberle|8887:habrán|8780:hayamos|8674:haberla|8624:habia|8569:habrías|7163:hubiéramos|5796:habrás|5431:habiendo|4783:habríamos|3982:hubiesen|3842:habré|3746:habernos|3521:hubieses|2920:haberlos|2581:habremos|1809:hubiésemos|1749:haberles|1695:hayáis|1681:habérmelo|1676:habértelo|1271:habérselo|1232:haberlas|1050:hubieron|1047:habíais|790:haberos|743:habida|648:aver|629:habiéndose|626:hubiere|594:habréis|558:hubierais|336:hube|325:habríais|306:helo|298:habidos|252:habérsela|226:habidas|222:heme|199:habérsele|170:hela|165:hubieseis|131:hete|128:habérmela|127:habérnoslo|110:hubieren|107:habiéndolo|97:habérselos|91:hubimos|84:habértela|82:habiéndole|73:habiéndome|44:habiéndola|43:habérseles|42:habérmelas|40:habiéndote|34:habéroslo|34:helos|30:habiéndonos|27:habe|27:huviera|26:habérmelos|26:hele|25:habértelos|25:helas|24:habiéndolos|23:habértelas|20:habiéndosele|18:huvo|16:habérnoslas|13:habérnosla|12:abía|12:hubieres|11:habiéndoles|11:havía|11:hubiste|10:habiéndolas|8:hayás|8:hobiese|7:habiéndosela|7:haviendo|7:ovieron|6:hayn|6:heles|6:huvieras|5:habiéndoos|4:habérnoslos|4:heis|4:hubiéremos
 6385698,yo,pron,,4302080:me|2083618:yo
@@ -17,7 +17,7 @@ count,spanish,pos,flags,usage
 5264273,tener,v,,986784:tengo|954339:tiene|682238:tienes|498611:tenemos|350961:tener|350059:tenía|264360:tienen|123709:tenido|100620:tuvo|91480:tuve|86947:tenga|59087:tendrá|49330:tenías|47201:tenían|43398:tengas|42905:tendrás|42473:tendría|40319:ten|39981:tendremos|39060:tendré|35790:teniendo|35272:teníamos|31723:tuviera|31220:tuvimos|26783:tengan|23456:tuvieron|22883:tendrán|22480:tuviste|21728:tenéis|17130:tengamos|10361:tenerlo|9983:tendrías|8641:tendríamos|8327:tuvieras|7332:tenerte|6576:tendrían|5552:tenerla|4987:tuvieran|4724:tenés|4582:tuviese|4374:tuviéramos|2941:tenerlos|2453:tendréis|2251:tenerme|2036:tengáis|2021:tened|1619:tenerle|1327:teníais|1192:tenerlas|1155:tenerse|876:tuvieses|706:tenlo|694:tuviesen|634:tuvisteis|612:tuviésemos|543:tenernos|408:tendríais|377:tenida|365:tenidos|305:teneros|274:tenerles|263:tenme|258:tenidas|246:téngalo|234:téngase|229:tuvierais|221:teniéndolo|176:tené|168:teniéndote|167:tenla|142:teniéndola|128:téngame|101:ténganlo|90:teniéndolos|89:teniéndome|84:tuviere|80:tenlos|70:tente|65:tenedlo|65:teniéndose|62:teniéndole|49:tuvieseis|44:teniéndolas|41:teneos|41:tengámoslo|41:tenle|39:ténganme|37:téngala|36:tié|32:tengámosla|26:tenelo|26:teneme|26:tenenos|26:tenérselo|24:tengás|24:tuvieren|22:ténganos|21:tenedme|18:teniéndonos|17:téngalos|15:teniéndoos|15:ténganlos|12:tenlas|12:téngale|10:tennos|9:tenérmelo|9:téngalas|9:ténganle|9:ténganse|8:tenedla|7:teniéndoles|7:tuvieres|7:ténganla|7:ténganlas|7:ténmelo|6:tenérsela|6:tenértelo|5:tenedlos|5:tenela|5:tenérselas|4:tengámoslos|4:tenles|4:tenérsele|4:tenértelas|4:téngannos
 5080634,se,pron,,5080634:se
 4822239,tú,pron,,3154427:te|946172:tú|483867:ti|206465:contigo|31308:tí
-4809379,ir,v,,1072351:vamos|662485:voy|604495:va|439955:ir|336124:vas|198486:ve|186422:van|172489:vaya|169636:iba|137917:ves|104001:ido|95198:vete|76578:iré|62112:irme|41592:vámonos|39835:vayas|36800:irse|32174:irnos|31686:iremos|30501:vayan|29813:irá|28846:irte|26827:iban|24104:yendo|23630:ibas|23518:vayamos|18130:íbamos|16029:irás|14183:vais|13867:iría|13465:irán|8740:váyanse|8616:váyase|6053:id|2827:iros|2566:irías|2098:ba|2063:iríamos|2019:vayámonos|1931:irían|1456:vayáis|1175:andá|801:yéndose|790:ibais|777:llendo|775:andate|705:iréis|586:idos|278:yéndome|224:veme|214:irle|191:yéndote|182:vele|166:andale|163:hiba|106:yéndonos|86:irlo|65:irla|65:iríais|60:irlos|48:irles|45:idle|37:veles|35:irlas|29:hibas|25:íos|23:venos|22:yéndole|20:írsele|16:vayás|14:hiban|11:vamanos|7:idles|6:andalo|5:váyale|5:írselo|4:írseles
+4809392,ir,v,,1072351:vamos|662485:voy|604495:va|439955:ir|336124:vas|198486:ve|186422:van|172489:vaya|169636:iba|137917:ves|104001:ido|95198:vete|76578:iré|62112:irme|41592:vámonos|39835:vayas|36800:irse|32174:irnos|31686:iremos|30501:vayan|29813:irá|28846:irte|26827:iban|24104:yendo|23630:ibas|23518:vayamos|18130:íbamos|16029:irás|14183:vais|13867:iría|13465:irán|8740:váyanse|8616:váyase|6053:id|2827:iros|2566:irías|2098:ba|2063:iríamos|2019:vayámonos|1931:irían|1456:vayáis|1175:andá|801:yéndose|790:ibais|777:llendo|775:andate|705:iréis|586:idos|278:yéndome|224:veme|214:irle|191:yéndote|182:vele|166:andale|163:hiba|106:yéndonos|86:irlo|65:irla|65:iríais|60:irlos|48:irles|45:idle|37:veles|35:irlas|29:hibas|25:íos|23:venos|22:yéndole|20:írsele|16:vayás|14:hiban|13:void|11:vamanos|7:idles|6:andalo|5:váyale|5:írselo|4:írseles
 4509652,con,prep,,4509652:con
 4351664,qué,pron,,4351664:qué
 4121086,suyo,determiner,,3109129:su|1011957:sus
@@ -139,7 +139,7 @@ count,spanish,pos,flags,usage
 448607,entre,prep,,448607:entre
 446877,después,adv,,433246:después|13631:despues
 437180,parte,n,,377788:parte|59392:partes
-430920,mi,n,,429362:mis|1558:mu
+429362,mi,n,,429362:mis
 429003,acuerdo,n,,418814:acuerdo|10189:acuerdos
 428549,escuchar,v,,111246:escucha|48714:escuchar|31610:escúchame|27633:escuché|22215:escuche|20862:escuchado|19606:escuchando|16302:escuchen|15445:escucho|13066:escuchas|11876:escuchaste|9457:escuchó|5843:escucharme|5333:escuches|5330:escuchad|5303:escuchan|5232:escucharlo|4706:escuchaba|4544:escuchamos|4431:escúcheme|4261:escucharon|3442:escucharte|2727:escuchame|2250:escúchenme|2123:escucharla|1945:escuchará|1572:escuchadme|1399:escucharé|1279:escuchemos|1159:escuchara|1024:escucharlos|983:escuchaban|894:escucharán|815:escucharle|799:escucharía|762:escucharás|667:escucharemos|636:escucharnos|572:escúchate|569:escúchalo|563:escucharas|551:escuchada|483:escucharse|474:escuchados|470:escucharlas|407:escuchándome|396:escuchadas|392:escucharan|366:escúchala|349:escuchábamos|331:escuchabas|302:escuchándote|287:escucháis|261:escúchanos|241:escuchéis|226:escuchá|218:escúchale|206:escuchémoslo|204:escuchándolo|201:escucharías|156:escucharles|153:escuchase|153:escuchándola|140:escucharían|139:escucharos|137:escúchalos|126:escúchenlo|121:escuchás|111:escúchelo|109:escuchándole|103:escuchémosla|99:escuchándonos|85:escuchare|80:escuchándolos|71:escuchasteis|66:escuchalo|62:escucháramos|61:escúchela|54:escúchenla|49:escuchadle|48:escucharíamos|48:escúchenos|45:escuchate|45:escúchense|42:escuchasen|41:escuchases|41:escúchales|40:escuchándose|39:escúchelos|36:escúchese|34:escúchele|29:escucharéis|29:escuchándoles|27:escúchalas|27:escúchennos|26:escuchándolas|24:escuchadnos|24:escuchala|24:escúchenlos|21:escuchémosle|20:escuchadla|19:escuchémoslas|17:escucharais|17:escúchenle|16:escuchadlo|16:escuchaos|16:escuchémoslos|15:escuchándoos|14:escuchale|14:escuchalos|11:escuchanos|11:escuchárselo|8:escucharíais|8:escuchártelo|7:escuchareis|6:escuchásemos|5:escuchabais|4:escuchadles
 417647,momento,n,,376691:momento|40956:momentos
@@ -325,7 +325,7 @@ count,spanish,pos,flags,usage
 154899,convertir,v,,24003:convertido|19997:convierte|19366:convirtió|15627:convertirse|10317:convertir|5249:convierten|5080:convirtiendo|4498:convertirme|4325:convierta|4316:convertirá|3963:convirtieron|3576:convertí|3495:convertirte|2310:convertiría|2163:convertiste|1961:convertirlo|1817:convirtiéndose|1734:convertía|1645:convertiré|1619:conviertes|1433:convertimos|1314:convirtiera|1173:convertidos|1131:conviertan|1121:convertirás|1107:convertirla|1063:conviertas|1043:convierto|1027:convertirán|1016:convertirnos|651:convertirlos|566:convertían|554:convertiremos|444:conviértete|356:convertirían|302:convirtiéndolo|290:convirtieran|260:convertirlas|236:convirtiéndola|234:convirtamos|215:convirtieras|197:convirtiéndome|182:convertirías|181:convirtiese|167:convirtiéndote|162:convertirle|116:convertiros|116:convirtiéndolos|88:conviértelo|86:convertiríamos|84:conviérteme|76:convertís|75:convirtiéndolas|68:convirtiéndonos|66:convertías|58:conviértase|47:convertiréis|47:convirtiéndole|43:convertirles|43:conviértela|36:convirtiéramos|33:conviértanse|31:convertisteis|29:convertíamos|28:convirtáis|22:convirtiesen|19:conviértalo|18:convertíos|16:convirtámoslo|15:conviértelos|13:convirtieses|13:conviértame|12:convertid|12:convertime|11:convirtámonos|11:conviértanlo|10:convirtiéndoles|7:convertidlo|7:convirtiésemos|6:conviértanme|6:conviértenos|5:convertite|5:convirtierais|5:convirtámosla|5:conviértanla|5:conviértele|4:convertilo|4:convertilos|4:convertiríais|4:convirtiéndoos|4:conviértelas
 154485,difícil,adj,,132094:difícil|15964:difíciles|6427:dificil
 154293,cara,n,,139709:cara|14584:caras
-153301,sino,conj,,153281:sino|20:sinon
+153305,sino,n,,153281:sino|24:sinos
 152797,genial,adj,,146594:genial|6203:geniales
 152281,tocar,v,,32852:tocar|29332:toca|10756:tocado|9524:tocando|9185:tocó|5634:tocaba|4776:tocas|4590:toco|4103:tocan|3806:toqué|3449:toquen|2638:tocarlo|2561:tocarme|2267:tocarla|2203:tocamos|1794:tocará|1751:tocarte|1722:tocaste|1518:tocaron|1436:tocara|1360:tocaré|1103:tocaban|1007:tócame|954:tocaría|725:tocarle|626:tocados|614:tocarse|547:tocarlos|519:tocaremos|517:toquéis|487:tocarán|480:toquemos|473:tócala|472:tócalo|448:tocabas|434:tocábamos|428:tocaras|419:tocarás|399:tocarnos|394:tocarlas|347:tocaran|271:tocad|266:tocándose|228:tocase|222:tocándome|148:tócate|130:tocarles|124:tocándote|123:tocáis|118:tocarías|115:tocándole|109:tocándolo|106:tócale|103:tocarían|91:tocare|89:tocándola|85:tocáramos|77:tóquelo|71:tocame|63:tóquela|62:tócalos|53:tóqueme|50:tocaríamos|48:tocaros|47:tocás|47:tócanos|46:tócalas|45:tocasen|43:tocándonos|37:toqués|35:tocá|32:tocalo|30:tocala|30:tóquense|29:tocándolos|27:tocaréis|27:tóquese|25:tocases|25:tóquenla|24:tóquenlo|22:tocándolas|19:tócales|17:tocadlo|17:tocasteis|15:tocale|14:tocarais|13:tocárselo|13:tóquelos|12:tocabais|12:tocadme|12:tocate|12:tocándoles|10:tocadla|10:tocártelo|10:tocásemos|9:tócamela|9:tócamelo|9:tóquenlos|8:toquémosla|7:tocárselos|7:tóquelas|7:tóquenles|7:tóquenos|6:tocármela|6:tóquele|6:tóquenme|5:tocadle|5:tocalas|5:tocaseis|5:tocármelas|5:tocártela|4:tocalos|4:tocaos|4:tocármelo|4:tocárselas
 151970,largo,adj,,91148:largo|39863:larga|11316:largas|9643:largos
@@ -442,6 +442,7 @@ count,spanish,pos,flags,usage
 110802,obra,n,,72583:obra|38219:obras
 110528,descubrir,v,,22328:descubrir|18480:descubierto|12686:descubrió|8601:descubrí|6743:descubre|4284:descubrieron|3912:descubrimos|2836:descubra|2746:descubren|2421:descubrirlo|2190:descubierta|2170:descubriste|1822:descubriendo|1548:descubiertos|1530:descubro|1529:descubran|1402:descubrirá|1123:descubres|1114:descubriera|1075:descubriremos|883:descubrirás|875:descubrirán|764:descubiertas|762:descubría|732:descubramos|704:descubriré|619:descubras|537:descubriría|504:descubrirse|448:descubrieran|272:descúbrelo|231:descubrían|228:descubrirla|205:descubrirían|203:descubriese|161:descubrieras|149:descubrirme|142:descubrirlos|140:descubrirnos|99:descubrirte|92:descubrirle|92:descubriéramos|85:descubriríamos|85:descubrirías|77:descubrámoslo|69:descubrirlas|66:descubriéndose|60:descubrid|58:descubriréis|47:descúbrete|45:descúbralo|44:descubriesen|43:descubriéndolo|41:descubrís|40:descubrías|38:descubríamos|29:descúbranlo|28:descubráis|27:descúbrase|25:descubrieses|24:descubristeis|22:descubrirles|22:descúbranse|18:descubriésemos|16:descúbreme|13:descubriros|13:descubriéndome|12:descubriéndote|11:descubriéndole|10:descubriéndonos|8:descubridlo|8:descúbrela|7:descubrierais|7:descubrilo|7:descubriéndola|7:descubriéndolos|7:descúbrala|6:descubríos|6:descúbrele|5:descubridla|5:descubriere|5:descubriríais
 110511,andar,v,,42855:anda|18318:andar|14165:andando|6040:andaba|4872:andan|4566:andas|3181:ando|2399:ande|1563:anduvo|1416:andaban|1331:andamos|1007:andado|799:anden|795:andabas|752:anduve|726:ándale|597:andará|560:ándate|422:andaría|400:andábamos|318:anduviera|301:anduvieron|269:andarse|255:andaré|238:ándele|237:anduviste|198:anduvimos|187:andás|182:andarán|161:andemos|138:andarás|136:andáis|116:andaremos|107:andarme|97:anduvieran|90:andad|71:andarían|64:anduvieras|63:anduviese|61:andarte|48:andarnos|42:andarías|32:andaríamos|31:ándese|27:andarle|26:andéis|23:anduviesen|22:andarlo|22:ándalos|19:andabais|18:andaos|18:ándenle|17:anduviéramos|12:ándalo|11:andados|9:andaron|9:andés|8:andarla|8:anduviésemos|8:andándole|7:andarlos|6:andaros|6:anduvieses|6:ándense|5:anduvisteis|5:andándome|5:andándose|4:andaréis|4:andaríais
+110456,respeto,n,,65919:respecto|41559:respeto|2936:respetos|42:respectos
 110424,fácil,adj,,104304:fácil|6120:fáciles
 110276,película,n,,78746:película|31530:películas
 109716,cuanto,adv,,109716:cuanto
@@ -727,7 +728,6 @@ count,spanish,pos,flags,usage
 66030,objetivo,n,,47978:objetivo|18052:objetivos
 66004,reír,v,,11054:ríe|10862:reír|6811:riendo|4404:ríen|3981:ríes|2765:reírse|2574:reía|2567:rió|2083:riéndose|1577:reir|1247:reían|1244:reímos|1241:reírte|1212:reído|1107:rieron|1091:reírme|1077:ríete|799:reí|764:riera|731:rían|542:reírnos|452:reirán|442:reirá|419:reíamos|384:reiría|370:reiremos|368:reís|346:reíste|315:reiré|308:reirás|298:riéndote|265:ríanse|252:reías|211:riéndome|186:reíros|169:riéndonos|157:ríase|142:reirían|133:reirías|127:riesen|122:rias|100:rieran|91:riáis|83:riamos|64:rieras|61:riese|53:reíd|47:riámonos|40:reiríamos|36:reiréis|34:reíais|33:reíos|33:riais|28:riéndoos|25:reísteis|23:reíte|16:reírle|10:riéramos|8:riéndole|6:rieses|5:reiríais|5:ríele|4:reídos
 65961,i,none,NOUSAGE,65961:i
-65961,respecto,n,,65919:respecto|42:respectos
 65852,salud,n,,65646:salud|206:saludes
 65847,the,none,NOUSAGE,65847:the
 65839,completo,adj,,38401:completo|22564:completa|2626:completos|2248:completas
@@ -823,7 +823,6 @@ count,spanish,pos,flags,usage
 56910,totalmente,adv,,56910:totalmente
 56762,contestar,v,,11159:contesta|10083:contestar|7749:contestó|2930:conteste|2724:contestado|2321:contéstame|1935:contesté|1919:contestas|1781:contestes|1688:contesto|1161:contestaba|994:contestaste|918:contestaré|912:contestan|871:contestando|693:contestarle|582:contesten|563:contestaron|560:contestarme|519:contestará|362:contésteme|307:contestarte|302:contestabas|274:contestadas|257:contestaría|256:contestada|247:contestara|214:contestame|210:contéstale|187:contestamos|169:contestarás|159:contestaban|138:contestarla|137:contestarlas|111:contestaras|98:contestarles|91:contestarán|82:contestarlo|81:contestad|74:contestaremos|74:contéstenme|53:contestados|53:contestarnos|51:contestarías|48:contestare|48:contestase|47:contestadme|43:contestarse|43:contéstalo|42:contestaran|37:contestemos|35:contestáis|30:contestá|27:contestarían|27:contéstele|25:contestándole|24:contestéis|21:contestándome|21:contestás|17:contestábamos|16:contéstanos|15:contéstala|13:contestale|12:contéstenos|10:contestarlos|9:contestaros|8:contestanos|8:contestaréis|8:contéstalas|8:contéstales|8:contéstelas|8:contéstenla|7:contestasen|7:contéstate|6:contestalo|6:contestases|6:contestándose|6:contéstela|5:contestártelas|4:contestaríamos|4:contestate|4:contéstese
 56729,peligroso,adj,,36177:peligroso|10101:peligrosa|6374:peligrosos|4077:peligrosas
-56629,salvo,adj,,55865:salvo|764:salvos
 56529,jurar,v,,41257:juro|2305:jurar|1992:juró|1984:juré|1183:juraría|1157:juras|774:juramos|737:juraste|516:júralo|483:juran|433:juraron|426:jure|361:júrame|311:jures|310:jurarlo|284:juraba|275:jurando|191:júramelo|132:juraré|112:juráis|95:jurará|92:juraban|84:jurarme|74:jurad|71:juren|69:jurarle|61:jurara|51:juremos|47:jurarán|45:jurarías|44:jurarás|36:júrelo|35:jurarte|32:jurasteis|30:júreme|28:jurarían|26:juradlo|24:juraremos|23:juradme|23:juralo|22:juraran|20:jurármelo|19:jurabas|19:jurándome|18:juréis|17:jurase|16:jurándole|15:juraras|14:jurárselo|13:jurame|12:júrenme|10:jurándose|10:jurártelo|10:júremelo|9:jurarnos|9:jurarse|9:júrenlo|8:jurasen|7:jurádmelo|7:jurámelo|7:jurás|6:juraríais|6:jurémonos|6:júrale|5:juraros|5:jurábamos|5:jurándolo|4:jurarla|4:jurarles|4:juraríamos
 56445,agradecer,v,,20470:agradezco|4873:agradecer|3568:agradecerte|3522:agradecerle|3309:agradecería|2692:agradecemos|2557:agradece|1449:agradecerles|1339:agradeció|1087:agradecerme|1010:agradecérselo|827:agradezcas|733:agradecértelo|711:agradezca|701:agradecerá|674:agradeceré|607:agradecen|569:agradecí|533:agradecerás|499:agradeces|436:agradecérmelo|342:agradeciendo|332:agradecía|323:agradecerán|293:agradécele|272:agradeceros|270:agradeceríamos|242:agradezcan|155:agradecieron|141:agradeceremos|133:agradezcamos|120:agradeciéndole|119:agradecerlo|119:agradézcale|118:agradecernos|94:agradeciera|92:agradeciste|81:agradéceme|67:agradézcaselo|66:agradecerías|66:agradeciéndome|66:agradécemelo|62:agradecerían|55:agradecéroslo|49:agradecían|40:agradécelo|38:agradecimos|36:agradecele|28:agradézcanle|25:agradeciéndomelo|25:agradeciéndote|24:agradeced|23:agradéceles|22:agradeciéndoles|21:agradecérselos|21:agradezcáis|19:agradecéis|18:agradecérnoslo|17:agradeceréis|14:agradeciéndonos|13:agradecieras|13:agradecérsela|12:agradecieran|12:agradezcámosle|12:agradézcanselo|11:agradecerse|11:agradeciéndoselo|11:agradecíamos|10:agradecerla|10:agradecerlos|10:agradecías|10:agradézcame|9:agradeceme|9:agradézcanme|8:agradeciese|8:agradézcamelo|7:agradecelo|7:agradécenos|7:agradécete|6:agradézcales|5:agradeceles|5:agradeciéndotelo|5:agradézcanos|4:agradecedle|4:agradeciéramos|4:agradecé|4:agradecés|4:agradécetelo
 56296,disculpa,n,,38585:disculpa|17711:disculpas
@@ -833,6 +832,7 @@ count,spanish,pos,flags,usage
 56079,unir,v,,6805:une|6803:unirse|5231:unir|4424:unió|3389:unen|3024:unirte|2776:unirme|2294:únete|1808:unieron|1555:uní|1524:unirnos|1502:unirá|1222:unimos|1134:unan|1118:unes|1095:unía|935:uniendo|852:unirán|702:uniera|694:uniré|631:únanse|618:uniste|426:unamos|421:únase|418:unían|411:uniría|396:unirás|371:uniéndose|356:uniremos|340:uníos|265:unirlos|264:unieran|237:unieras|231:uniros|204:unámonos|131:unirían|117:unirlo|114:unirlas|88:uniese|79:uniéramos|74:unirías|71:unirla|69:unid|64:unís|58:uniéndome|58:unáis|57:uniéndote|55:unírsele|49:uniéndonos|49:unírseles|34:uniréis|33:uniéndolos|31:unite|29:uníamos|28:uniesen|25:unírteles|24:unírmeles|21:uniéndolas|20:uniríamos|17:unías|16:unieses|16:uniéndolo|15:unirles|15:úneteles|14:unirle|14:unisteis|13:unierais|13:uniéndola|11:unírtele|11:únelo|10:uniésemos|7:unámoslos|7:únelas|7:únelos|7:únenos|6:uniéndosele|5:únalo|5:únetele|4:unieseis|4:unámoslo|4:unírmele|4:únalos
 56068,disfrutar,v,,13089:disfrutar|8141:disfruta|5707:disfrutando|3761:disfruten|3001:disfruto|2742:disfrutado|1812:disfruté|1683:disfrutan|1516:disfrutas|1396:disfrutarlo|1302:disfrutaba|1220:disfrútalo|981:disfrutó|949:disfrutamos|779:disfrutaste|648:disfrutemos|632:disfrutad|523:disfrutará|522:disfrutaron|476:disfrutaré|456:disfrutaría|378:disfrutarla|362:disfrutarán|315:disfrutaban|294:disfrutarás|282:disfrútenlo|255:disfrutaremos|245:disfrútala|231:disfrutara|195:disfrútelo|151:disfrutándolo|148:disfrutaras|135:disfrutarías|126:disfrutabas|118:disfrutéis|108:disfrutalo|108:disfrutaran|102:disfrutarlas|97:disfrutábamos|86:disfrutarlos|69:disfrutarían|65:disfrútalos|62:disfrutáis|62:disfrútenla|57:disfrutadlo|52:disfrutarse|50:disfrutada|48:disfrútela|41:disfrutados|37:disfrutémoslo|31:disfrutare|30:disfrutadas|30:disfrutaríamos|27:disfrutaréis|26:disfrutala|23:disfrútenlos|22:disfrutadla|22:disfrutándola|22:disfrútalas|21:disfrutase|21:disfrutá|20:disfrutáramos|14:disfrutarte|11:disfrutases|10:disfrutarais|10:disfrutasen|10:disfrútenlas|9:disfrútelos|8:disfrutarnos|8:disfrutasteis|8:disfrutémosla|8:disfrútelas|7:disfrutadlas|7:disfrutalos|7:disfrutarme|7:disfrutás|6:disfrutándose|4:disfrutadlos|4:disfrutareis|4:disfrutándolas|4:disfrutándolos|4:disfrutémonos|4:disfrútame|4:disfrútense
 55969,internacional,adj,,41642:internacional|14327:internacionales
+55865,salvo,prep,,55865:salvo
 55754,total,adj,,53811:total|1943:totales
 55737,equivocado,adj,,33677:equivocado|15521:equivocada|4154:equivocados|2385:equivocadas
 55729,casado,adj,,26909:casado|15398:casada|11798:casados|1624:casadas
@@ -1073,7 +1073,6 @@ count,spanish,pos,flags,usage
 44610,lanzar,v,,9530:lanzar|7055:lanzó|4548:lanzado|2672:lanzando|2136:lanzaron|1711:lanzan|1224:lanzarse|1142:lancé|1096:lanzaba|993:lanzamos|954:lanzo|885:lanzados|752:lanzará|711:lancen|576:lanzaban|566:lanzaste|560:lanzarme|537:lanzarlo|522:lanzaré|427:lánzala|424:lanzarte|351:lanzarla|332:lanzarle|330:lanzara|328:lanzaremos|318:lanzarán|296:lánzalo|290:lanzaría|266:lánzate|251:lanzarnos|221:lánzame|211:lancemos|199:lanzándose|150:lanzarlos|130:lanzaran|97:lánzale|95:lanzarlas|95:lanzándome|88:lanzándole|84:lanzad|83:lanzarles|74:lanzarían|70:lanzarás|61:lanzaras|57:lanzabas|55:lanzábamos|52:lanzándolo|50:lanzándote|43:lanzase|41:lánzamela|40:lanzarías|39:lánzalos|34:lanzándonos|33:lanzare|29:lanzándola|29:láncelo|29:láncenlo|28:lanzándoles|26:lanzame|24:lanzáis|24:láncese|23:lanzáramos|23:lánzamelo|22:lanzala|22:lanzaros|22:lánzalas|20:lancéis|20:lanzaríamos|20:lanzándolos|19:lanzalo|16:lanzándolas|14:lanzasen|14:lanzárselos|14:lánceme|14:láncenlos|13:lanzadlo|13:lanzársela|13:lanzárselo|13:lánzales|12:lancémonos|12:láncela|12:láncelos|11:lanzate|11:láncenla|11:lánzanos|10:lanzasteis|10:láncenme|9:lanzadlos|9:lanzaos|9:lanzárselas|9:láncense|8:lanzadme|7:lanzadlas|7:lanzadle|7:lanzá|6:lancémosle|6:lancémoslo|6:lanzármelo|6:lanzártelo|5:lanzártela|5:láncenle|5:láncenles|4:lanzabais|4:lanzalas|4:lanzaréis|4:lanzársele|4:lanzásemos|4:láncelas|4:láncenlas
 44592,material,n,,30022:material|14570:materiales
 44588,espíritu,n,,37197:espíritu|7391:espíritus
-44495,respeto,n,,41559:respeto|2936:respetos
 44487,teniente,n,,43673:teniente|761:tenientes|53:tenienta
 44467,Europa,prop,,44467:europa
 44444,tuya,n,,39439:tuya|5005:tuyas
@@ -1161,7 +1160,6 @@ count,spanish,pos,flags,usage
 40695,zapato,n,,33689:zapatos|7006:zapato
 40669,enamorado,adj,,21726:enamorado|12952:enamorada|5352:enamorados|639:enamoradas
 40630,conocimiento,n,,30815:conocimiento|9815:conocimientos
-40627,bello,adj,,21729:bella|9717:bello|6822:bellas|2192:bellos|167:bellido
 40559,intención,n,,30143:intención|10416:intenciones
 40526,guapo,adj,,18212:guapo|18067:guapa|2179:guapas|2050:guapos|10:wapo|8:wapa
 40428,jugador,n,,19695:jugadores|19122:jugador|1144:jugadora|467:jugadoras
@@ -1554,6 +1552,7 @@ count,spanish,pos,flags,usage
 28625,obviamente,adv,,28625:obviamente
 28567,robo,n,,23822:robo|4745:robos
 28554,jim,none,NOUSAGE,28554:jim
+28551,bella,n,,21729:bella|6822:bellas
 28542,empleado,n,,16913:empleados|11629:empleado
 28495,practicar,v,,8477:practicar|3863:practicando|3481:practica|1879:practicado|1468:practican|925:practico|885:practicaba|810:practicas|726:practicamos|679:practicó|499:practique|478:practicada|421:practicaban|350:practiqué|323:practicaron|292:practiquen|250:practicadas|230:practicados|213:practicarlo|206:practiquemos|192:practicarse|161:practicaremos|160:practicaré|157:practiques|149:practicaste|117:practicara|114:practicará|103:practicarle|96:practicarla|85:practicábamos|83:practicarán|68:practicabas|59:practicaran|47:practicarás|36:practicaras|36:practicáis|34:practicaría|34:practicándose|29:practicad|29:practicarlas|29:practicase|29:practicándolo|27:practicarlos|22:practicare|18:practicáramos|14:practicasen|13:practicándola|12:practícalo|9:practicarían|9:practicarías|8:practicándole|7:practicarles|7:practicarte|7:practíquese|5:practicases|5:practicasteis|5:practicárseles|5:practiquéis|4:practicarme|4:practicaríamos|4:practicándolos|4:practicársele|4:practíquense
 28479,hoja,n,,16527:hojas|11768:hoja|121:foja|63:fojas
@@ -2654,7 +2653,6 @@ count,spanish,pos,flags,usage
 14880,joya,n,,10834:joyas|4046:joya
 14872,repartir,v,,2924:repartir|1598:reparte|1150:repartiendo|980:repartido|864:repartidos|849:reparten|540:repartió|517:repartieron|498:repartidas|495:repartimos|448:repartía|336:repartirse|312:repartiremos|310:repartida|308:repartían|265:reparta|247:repartirán|204:repartirlo|197:repartirá|189:repartan|154:repartes|116:repartiré|111:repartirnos|104:repartirlos|97:repartí|95:repartirlas|64:repartiría|62:repartamos|54:repartiéndose|49:repartiste|48:repartiera|47:repartirla|44:repartieran|44:repártelo|43:repartirían|31:repartíamos|31:repártelas|29:repartas|27:repartiríamos|25:repártelos|22:repartid|19:repartiese|19:repartiros|18:repartías|16:repartirás|15:repartís|13:repártela|12:repartámonos|12:repartíos|11:repartiéndolos|11:repartiéramos|10:repartidlas|10:repartirle|9:repartiéndolas|9:repártalas|8:repartidlo|8:repartirles|8:repartiéndola|8:repartámoslo|8:repartírselo|8:repártalos|8:repártanse|8:repárteme|7:repartiesen|7:repartiéndonos|7:repartírnoslo|7:repártanlas|6:repartidlos|6:repartirme|6:repartiréis|6:repartisteis|6:repartiéndolo|5:repartírsela|5:repártanlos|4:repartieras|4:repartiéndoles|4:repartáis|4:repartíoslo|4:repartírnoslas|4:repártanlo|4:repártanme
 14862,titular,n,,10518:titular|4344:titulares
-14854,gerente,n,,12162:gerente|820:rd|805:gerentes|319:bos|264:ec|180:nis|111:hos|84:py|39:ecs|35:gerenta|35:rds
 14852,ambulancia,n,,13456:ambulancia|1396:ambulancias
 14842,Pérez,prop,,14842:pérez
 14830,Brasil,prop,,14830:brasil
@@ -2917,6 +2915,7 @@ count,spanish,pos,flags,usage
 13037,confundido,adj,,7781:confundido|4004:confundida|1043:confundidos|209:confundidas
 13036,novedad,n,,7686:novedad|5350:novedades
 13010,federación,n,,11844:federación|1166:federaciones
+13002,gerente,n,,12162:gerente|805:gerentes|35:gerenta
 12999,frecuente,adj,,7316:frecuente|5683:frecuentes
 12996,asociado,adj,,4666:asociados|4299:asociado|2418:asociada|1613:asociadas
 12994,rival,n,,8469:rival|4525:rivales
@@ -2928,6 +2927,7 @@ count,spanish,pos,flags,usage
 12968,pánico,n,,12928:pánico|40:pánicos
 12957,dispositivo,n,,9665:dispositivo|3292:dispositivos
 12950,infancia,n,,12861:infancia|89:infancias
+12939,estando,none,NOUSAGE,12939:estando
 12937,tubo,n,,9254:tubo|3683:tubos
 12936,divino,adj,,5796:divina|5622:divino|795:divinos|723:divinas
 12935,Elena,prop,,12928:elena|7:elenas
@@ -2999,6 +2999,7 @@ count,spanish,pos,flags,usage
 12484,emocionante,adj,,11436:emocionante|1048:emocionantes
 12481,espectador,n,,6763:espectadores|5453:espectador|225:espectadora|40:espectadoras
 12476,aliento,n,,12255:aliento|221:alientos
+12476,doc,n,,12436:doc|40:docs
 12469,flota,n,,11920:flota|549:flotas
 12459,músculo,n,,8147:músculos|4312:músculo
 12450,postura,n,,10066:postura|2384:posturas
@@ -3009,7 +3010,6 @@ count,spanish,pos,flags,usage
 12438,infección,n,,9399:infección|3039:infecciones
 12438,retrato,n,,9437:retrato|3001:retratos
 12437,chupar,v,,2182:chupa|2089:chupar|1031:chupando|467:chupas|452:chúpate|442:chupan|427:chupo|391:chupó|364:chúpame|301:chúpamela|276:chupaba|261:chuparme|241:chuparse|205:chuparle|197:chuparte|177:chupen|170:chupé|165:chúpalo|145:chuparé|140:chúpala|139:chupaste|135:chupara|130:chuparla|109:chupármela|103:chupándosela|101:chuparlo|92:chuparon|78:chupará|72:chupártela|71:chupamos|67:chuparía|62:chupaban|61:chupame|53:chupándole|52:chupándose|51:chupate|45:chuparnos|41:chúpelas|40:chúpamelo|38:chuparles|36:chuparas|34:chupabas|33:chuparan|33:chupándome|31:chupándote|30:chúpale|29:chuparás|28:chuparlos|27:chuparán|26:chupaos|26:chúpatela|24:chuparlas|24:chupárselo|23:chupalo|22:chuparías|19:chupala|16:chupadme|14:chupármelo|14:chúpense|13:chupándolo|12:chupare|12:chuparos|12:chuparían|12:chupándola|11:chuparemos|11:chupándomela|10:chupemos|10:chupámela|10:chupándoles|10:chúpalos|10:chúpeme|10:chúpenme|10:chúpese|9:chupábamos|9:chupándotela|9:chupárselas|8:chupad|8:chupándonos|8:chúpatelo|8:chúpenmela|7:chupárselos|7:chúpelo|6:chupase|6:chupándoselo|6:chupáramos|6:chupártelo|5:chupándolas|5:chupárnosla|5:chúpenla|4:chupanos|4:chupáis|4:chupás|4:chupéis|4:chúpanos
-12436,doc,none,NOUSAGE,12436:doc
 12430,paisaje,n,,9554:paisaje|2876:paisajes
 12428,descender,v,,2517:descender|2290:desciende|1315:descendió|1183:descendiendo|1074:descendido|752:descienden|518:descendía|471:descendieron|392:descienda|284:descendemos|220:descendían|208:descenderá|163:desciendan|162:desciendo|91:descendí|83:descendiera|77:descenderán|77:descendimos|73:desciendes|63:descenderemos|60:descendamos|54:descendería|38:descenderé|33:descendíamos|28:descended|25:descendidos|24:descendida|22:descenderían|19:descendiese|19:descendiste|18:descendieran|16:desciendas|8:descenderás|7:descenderíamos|7:descendiéramos|7:descendéis|6:descenderlo|6:descendidas|5:descenderla|5:descenderse|4:descenderías|4:descendías
 12414,lanza,n,,10135:lanza|2279:lanzas
@@ -3067,6 +3067,7 @@ count,spanish,pos,flags,usage
 12104,extraer,v,,3591:extraer|1196:extrae|1126:extraído|881:extrajo|525:extraídos|493:extraída|486:extrayendo|449:extraen|329:extrajeron|326:extraídas|252:extraje|228:extraerle|221:extraerlo|204:extraía|193:extraemos|142:extraiga|139:extraerse|120:extraerla|104:extraigo|85:extraigan|85:extraían|84:extrajimos|72:extraeré|69:extraerlos|64:extraerá|56:extrajera|48:extraerán|47:extraerte|44:extraeremos|44:extraes|38:extraerles|36:extraerme|34:extrajiste|33:extraerlas|24:extrajeran|22:extraigas|21:extraigamos|18:extraería|16:extrajeras|15:extrayéndole|13:extrajese|13:extrayéndolo|13:extraérselo|12:extraernos|12:extraerían|11:extraíamos|10:extrayéndose|7:extraerás|7:extraérsela|6:extrajesen|6:extráele|5:extrayéndola|5:extrayéndoles|4:extraed|4:extraigáis|4:extrajéramos|4:extraéis|4:extraértela|4:extráelo
 12099,administrativo,adj,,4267:administrativo|3907:administrativa|1969:administrativos|1956:administrativas
 12096,paraíso,n,,11655:paraíso|441:paraísos
+12076,bello,adj,,9717:bello|2192:bellos|167:bellido
 12074,miserable,adj,,9343:miserable|2731:miserables
 12072,profesión,n,,10868:profesión|1204:profesiones
 12051,chuck,none,NOUSAGE,12051:chuck
@@ -3229,7 +3230,6 @@ count,spanish,pos,flags,usage
 11388,Biblia,prop,,10877:biblia|511:biblias
 11387,Gabriel,prop,,11387:gabriel
 11379,terrorista,adj,DUPLICATE,11379:terrorista
-11378,proyectar,v,,2539:proyectar|1951:proyecta|1064:proyectado|765:proyectada|709:proyectan|656:proyectando|488:proyectó|422:proyectaba|344:proyectadas|326:proyectarse|238:proyectados|219:proyectaban|194:proyectamos|178:proyectará|174:proyecte|136:proyectarán|132:proyectaron|75:proyectas|73:proyectándose|68:proyecten|63:proyectarla|63:proyectarlo|49:proyectara|47:proyectaría|38:proyecté|29:proyectarlos|28:proyectarme|25:proyectándolo|24:proyectarte|23:proyectaremos|23:proyectarlas|22:proyectarnos|22:proyectes|19:proyectábamos|18:proyectaran|18:proyectándola|17:proyectaré|13:proyectemos|11:proyectaste|10:proyectase|9:proyectarían|8:proyectándolos|7:proyectándome|6:proyectarle|6:proyectasen|6:proyéctate|5:proyectarás|5:proyectáramos|5:proyéctalo|4:proyectándonos|4:proyectándote
 11376,oración,n,,6811:oración|4565:oraciones
 11364,lidiar,v,,7501:lidiar|1723:lidiando|337:lidiado|307:lidiamos|194:lidiaron|191:lidiaré|139:lidian|139:lidiaremos|102:lidió|93:lidiaba|89:lidie|57:lidiarán|52:lidié|51:lidiaste|50:lidiados|45:lidiemos|41:lidiará|39:lidien|23:lidiara|21:lidies|19:lidiaban|18:lidiarás|13:lidiada|13:lidiarlo|12:lidiadas|11:lidiabas|11:lidiare|11:lidiarse|11:lidiaría|10:lidiábamos|7:lidiaras|7:lidiaríamos|6:lidiaran|6:lidiarlos|6:lidiándose|5:lidiarías|4:lidiad
 11361,impresionar,v,,3137:impresionar|1763:impresiona|1713:impresionó|654:impresionarme|465:impresionarte|362:impresionan|334:impresionarla|278:impresionas|235:impresionaron|220:impresionaba|208:impresionaste|205:impresione|169:impresionará|159:impresionarlo|138:impresionarlos|132:impresiono|131:impresionaría|109:impresionarnos|107:impresionarle|88:impresioné|87:impresionando|64:impresionara|61:impresionaban|53:impresióname|49:impresionarles|48:impresionarse|38:impresionarás|36:impresionen|32:impresiónalos|27:impresionamos|27:impresionarán|27:impresionaré|24:impresionarlas|19:impresionarían|16:impresionándome|14:impresionarías|13:impresionate|13:impresiónala|13:impresiónate|13:impresióneme|12:impresionemos|12:impresiónenme|11:impresionaremos|10:impresionaran|9:impresionaros|8:impresioname|5:impresionaras|5:impresionándola|4:impresionabas|4:impresiónalo
@@ -3446,6 +3446,7 @@ count,spanish,pos,flags,usage
 10284,ejemplar,adj,,5593:ejemplar|4691:ejemplares
 10281,disfraz,n,,6790:disfraz|3491:disfraces
 10269,muelle,n,,7661:muelle|2608:muelles
+10269,proyectar,v,,2539:proyectar|1951:proyecta|1064:proyectado|709:proyectan|656:proyectando|488:proyectó|422:proyectaba|326:proyectarse|238:proyectados|219:proyectaban|194:proyectamos|178:proyectará|174:proyecte|136:proyectarán|132:proyectaron|75:proyectas|73:proyectándose|68:proyecten|63:proyectarla|63:proyectarlo|49:proyectara|47:proyectaría|38:proyecté|29:proyectarlos|28:proyectarme|25:proyectándolo|24:proyectarte|23:proyectaremos|23:proyectarlas|22:proyectarnos|22:proyectes|19:proyectábamos|18:proyectaran|18:proyectándola|17:proyectaré|13:proyectemos|11:proyectaste|10:proyectase|9:proyectarían|8:proyectándolos|7:proyectándome|6:proyectarle|6:proyectasen|6:proyéctate|5:proyectarás|5:proyectáramos|5:proyéctalo|4:proyectándonos|4:proyectándote
 10243,creencia,n,,5681:creencias|4562:creencia
 10233,greg,none,NOUSAGE,10233:greg
 10233,sinceramente,adv,,10233:sinceramente
@@ -3665,8 +3666,8 @@ count,spanish,pos,flags,usage
 9465,cojón,n,,9399:cojones|66:cojón
 9457,angustia,n,,7501:angustia|1956:angustias
 9452,intensidad,n,,9151:intensidad|301:intensidades
+9447,acento,n,,8662:acento|775:acentos|10:accento
 9440,localidad,n,,6827:localidad|2613:localidades
-9437,acento,n,,8662:acento|775:acentos
 9426,extranjero,adj,DUPLICATE,5596:extranjera|3830:extranjeras
 9421,enloquecer,v,,1586:enloqueció|1572:enloquecer|1408:enloqueciendo|1205:enloquece|489:enloquecen|359:enloquecí|269:enloqueciste|263:enloquecieron|234:enloquecerá|203:enloquecería|192:enloquezcas|186:enloquecía|166:enloquezca|144:enloqueces|132:enloquezco|108:enloqueceré|96:enloquecerme|77:enloquecerán|77:enloqueciera|75:enloquezcan|70:enloquecían|53:enloquecerás|42:enloquecerte|41:enloquecimos|39:enloquecerse|38:enloqueciéndome|35:enloquecernos|31:enloquecerían|30:enloquecemos|28:enloqueceremos|19:enloquecerla|18:enloquezcamos|17:enloqueciéndote|14:enloquecías|13:enloquecerlos|13:enloquecerías|12:enloquecerlo|11:enloquecieras|9:enloqueciéndose|8:enloquecieran|8:enloquéceme|7:enloquecíamos|6:enloquecerle|6:enloqueceríamos|6:enloqueciéndolos|6:enloquécete
 9417,my,none,NOUSAGE,9417:my
@@ -4194,6 +4195,7 @@ count,spanish,pos,flags,usage
 7751,cohete,n,,4456:cohete|3295:cohetes
 7751,deseado,adj,,5110:deseado|1519:deseada|765:deseados|357:deseadas
 7749,álbum,n,,6585:álbum|1084:álbumes|45:albums|35:álbums
+7748,lente,n,,5784:lentes|1964:lente
 7747,recomendación,n,,4214:recomendación|3533:recomendaciones
 7743,guay,adj,,7700:guay|43:guais
 7738,lois,none,NOUSAGE,7738:lois
@@ -5066,6 +5068,7 @@ count,spanish,pos,flags,usage
 5810,escalar,v,,2930:escalar|760:escalando|388:escalado|294:escaló|140:escalé|106:escalaba|105:escalo|104:escalamos|95:escalan|76:escalaron|74:escalares|66:escale|65:escalarla|65:escalarlo|63:escalaremos|60:escalaré|49:escalaste|47:escalemos|40:escalara|36:escalen|35:escalaría|29:escalará|29:escales|26:escalaban|16:escalarán|16:escalábamos|14:escalad|14:escalarlas|9:escalaras|9:escalarás|8:escalabas|7:escalados|7:escalaran|7:escalarlos|7:escalarte|6:escaláis|4:escalarse|4:escalándolo
 5808,canalla,n,,4539:canalla|1269:canallas
 5804,dentista,n,,5211:dentista|593:dentistas
+5804,estarlo,none,NOUSAGE,5804:estarlo
 5803,Nicolás,prop,,5803:nicolás
 5802,adrian,none,NOUSAGE,5802:adrian
 5802,donación,n,,3290:donación|2512:donaciones
@@ -5082,7 +5085,6 @@ count,spanish,pos,flags,usage
 5787,sumamente,adv,,5787:sumamente
 5786,coordenada,n,,5595:coordenadas|191:coordenada
 5785,occidente,n,,5781:occidente|4:occidentes
-5784,lentes,n,,5784:lentes
 5782,Lucía,prop,,5782:lucía
 5781,foco,n,,3770:foco|2011:focos
 5781,longitud,n,,5204:longitud|577:longitudes
@@ -6506,6 +6508,7 @@ count,spanish,pos,flags,usage
 4004,confiscar,v,,651:confiscado|580:confiscar|379:confiscados|377:confiscadas|342:confiscó|316:confiscaron|227:confiscada|147:confiscamos|96:confisca|82:confiscan|81:confisqué|72:confisquen|70:confiscando|65:confisco|58:confiscaré|54:confisque|47:confiscaremos|40:confiscarán|39:confiscarlo|26:confiscarle|26:confiscaste|25:confiscará|23:confiscarla|19:confiscara|18:confiscaran|17:confiscaría|12:confiscarlos|12:confiscarían|11:confiscarte|11:confisquemos|10:confiscaban|9:confiscad|9:confiscarles|8:confiscaba|7:confiscarme|7:confiscasteis|5:confiscarlas|5:confiscándole|5:confisques|4:confiscas|4:confiscase|4:confísquelo|4:confísquenle
 4004,pezón,n,,2648:pezones|1356:pezón
 4004,proximidad,n,,2717:proximidad|1287:proximidades
+4003,bolo,n,,3179:bolos|824:bolo
 4003,castaño,n,,2403:castaño|975:castañas|625:castaños
 4002,agravar,v,,790:agravado|721:agrava|429:agravar|390:agravada|379:agravó|204:agravan|162:agravando|143:agravarse|99:agravados|91:agravará|89:agravaron|87:agravaba|71:agravadas|66:agravaría|55:agrave|54:agravándose|32:agraven|19:agravarán|16:agravaban|15:agravarlo|12:agravara|12:agraves|10:agravarla|9:agravas|8:agravarlos|7:agravarían|7:agravéis|6:agravaran|6:agravo|5:agravé|4:agravad|4:agravarlas
 4002,talón,n,,2185:talones|1817:talón
@@ -7586,7 +7589,6 @@ count,spanish,pos,flags,usage
 3183,disperso,adj,,1088:dispersos|876:dispersa|759:dispersas|460:disperso
 3183,preparativo,adj,,3132:preparativos|47:preparativo|4:preparativas
 3180,autónomo,adj,DUPLICATE,2081:autónomo|1088:autónomos|6:autonómas|5:autonóma
-3179,bolos,n,,3179:bolos
 3179,rogers,none,NOUSAGE,3179:rogers
 3177,campesino,adj,DUPLICATE,2118:campesina|1059:campesinas
 3177,renacer,v,,1111:renacer|522:renacido|389:renace|129:renacidos|118:renació|116:renacida|114:renacerá|77:renacen|76:renaciendo|70:renazca|64:renacía|51:renací|36:renacieron|31:renacerás|30:renacerán|27:renaceré|24:renaceremos|24:renacería|23:renazco|21:renacemos|20:renacían|19:renaciera|18:renaces|17:renaciste|16:renacidas|11:renazcan|7:renaciese|6:renazcas|5:renacerían|5:renacimos
@@ -7976,7 +7978,6 @@ count,spanish,pos,flags,usage
 2937,inmueble,n,,1498:inmuebles|1439:inmueble
 2937,paramédico,n,,1840:paramédicos|1016:paramédico|68:paramédica|13:paramédicas
 2936,allanamiento,n,,2478:allanamiento|458:allanamientos
-2936,tá,interj,,2687:ta|249:tá
 2935,acorralar,v,,986:acorralado|319:acorralados|246:acorralada|212:acorralar|165:acorraló|127:acorralaron|120:acorralando|76:acorrala|76:acorralan|56:acorralarlo|53:acorralamos|42:acorraladas|37:acorralarlos|31:acorrale|30:acorralé|29:acorralas|27:acorralarme|25:acorralaste|24:acorralaba|22:acorralaban|20:acorralo|18:acorralaremos|18:acorralarte|18:acorralen|16:acorralarle|16:acorrales|13:acorralarla|12:acorralarnos|12:acorralarán|12:acorralemos|10:acorralaré|8:acorralara|8:acorralándolo|8:acorralándome|7:acorrálalo|5:acorraladlo|5:acorralaran|5:acorralándolos|5:acorrálenlos|4:acorralarles|4:acorralarse|4:acorralará|4:acorralándola
 2935,casilla,n,,1714:casilla|1221:casillas
 2935,hospedar,v,,524:hospeda|226:hospedado|185:hospedaba|172:hospedó|157:hospedo|149:hospedar|148:hospedarse|129:hospedan|126:hospedando|100:hospedas|77:hospedamos|77:hospedarme|75:hospedaron|69:hospedados|65:hospedará|56:hospedada|53:hospedarán|51:hospedaban|42:hospedarnos|42:hospede|38:hospedé|36:hospedándose|31:hospedaré|30:hospedarte|29:hospedaremos|27:hospedales|20:hospedarlos|20:hospedaría|19:hospedara|18:hospedaran|14:hospedaste|14:hospeden|13:hospedarla|13:hospedábamos|12:hospedarás|12:hospedes|11:hospedarlo|5:hospedabas|5:hospedadas|5:hospedemos|4:hospedaras|4:hospedarle|4:hospedaros|4:hospedaríamos|4:hospedarían|4:hospedase|4:hospedáis|4:hospedándome|4:hospédate|4:hospédese
@@ -8271,6 +8272,7 @@ count,spanish,pos,flags,usage
 2775,influyente,adj,,1607:influyente|1148:influyentes|12:influente|8:influentes
 2775,keller,none,NOUSAGE,2775:keller
 2775,preston,none,NOUSAGE,2775:preston
+2773,home,n,,2624:home|149:homes
 2773,improvisado,adj,,1263:improvisado|809:improvisada|413:improvisados|288:improvisadas
 2773,relevancia,n,,2773:relevancia
 2772,centenario,n,,2546:centenario|226:centenarios
@@ -8430,6 +8432,7 @@ count,spanish,pos,flags,usage
 2687,lineal,adj,,2115:lineal|572:lineales
 2687,marginal,adj,,1488:marginal|1199:marginales
 2687,póliza,n,,2113:póliza|574:pólizas
+2687,ta,interj,,2687:ta
 2686,Clemente,prop,,2686:clemente
 2686,avalar,v,,395:avala|363:avalado|336:avalan|324:avalar|274:avalada|169:avaló|115:avalados|110:avale|66:avaladas|66:avalen|62:avalaron|52:avalando|49:avalaba|35:avalo|31:avalaban|28:avalara|28:avalé|23:avalará|22:avalaría|21:avalamos|13:avalaran|13:avalarlo|13:avalarán|11:avalarían|9:avalarte|9:avalaré|7:avalase|7:avalaste|6:avalarla|6:avalarme|5:avalarle|5:avalarlos|5:avalas|4:avalaremos|4:avalarse
 2686,comunión,n,,2584:comunión|102:comuniones
@@ -8558,7 +8561,6 @@ count,spanish,pos,flags,usage
 2625,anestesia,n,,2581:anestesia|44:anestesias
 2625,shannon,none,NOUSAGE,2625:shannon
 2624,ginger,none,NOUSAGE,2624:ginger
-2624,home,none,NOUSAGE,2624:home
 2624,impregnar,v,,574:impregnado|419:impregna|377:impregnada|184:impregnados|151:impregnadas|138:impregnaba|127:impregnar|113:impregnó|97:impregnan|92:impregnando|74:impregne|32:impregnarse|30:impregnará|28:impregnaron|23:impregnen|20:impregnaban|17:impregnándose|14:impregnarme|13:impregnándolo|11:impregnara|9:impregné|8:impregnamos|8:impregnarlo|8:impregno|7:impregnarla|7:impregnaría|6:impregnarlos|6:impregnaste|6:impregnándome|6:imprégnate|5:impregnarle|5:impregnas|5:impregnándolas|4:impregnarte
 2624,vii,none,NOUSAGE,2624:vii
 2623,extravagante,adj,,1841:extravagante|778:extravagantes|4:estravagante
@@ -9210,6 +9212,7 @@ count,spanish,pos,flags,usage
 2349,xv,none,NOUSAGE,2349:xv
 2346,credencial,n,,1677:credenciales|669:credencial
 2346,frederick,none,NOUSAGE,2346:frederick
+2345,antojar,v,,922:antoja|392:antoje|323:antojaba|226:antojó|109:antojan|79:antojaban|68:antojara|60:antojado|54:antojaron|25:antojen|18:antojase|16:antojarse|14:antojaría|10:antojársele|9:antojando|9:antojar|7:antojará|4:antojaran
 2344,vs,prep,,2344:vs
 2343,desolado,adj,,1161:desolado|785:desolada|244:desolados|153:desoladas
 2341,Reich,n,,2308:reich|33:reichs
@@ -9223,7 +9226,6 @@ count,spanish,pos,flags,usage
 2338,halagado,adj,,1308:halagado|941:halagada|67:halagados|22:halagadas
 2338,temple,n,,2302:temple|36:temples
 2337,bajada,n,,1860:bajada|477:bajadas
-2336,antojar,v,,922:antoja|392:antoje|323:antojaba|226:antojó|109:antojan|79:antojaban|68:antojara|60:antojado|54:antojaron|25:antojen|18:antojase|16:antojarse|14:antojaría|10:antojársele|9:antojar|7:antojará|4:antojaran
 2336,tachar,v,,439:tachado|433:tachar|181:tachó|121:tachados|110:tache|98:tachan|97:tachada|86:tachando|73:tacharon|73:taché|58:tacharlo|57:tachen|56:tachadas|47:tachaba|36:tacharé|32:tacharme|31:tachaste|30:táchalo|27:tachamos|24:tacharla|20:taches|19:tachaban|16:tacharte|14:táchala|12:tacharse|11:tachará|11:tacharán|10:tacharemos|10:tacharía|10:tachemos|10:tachándolo|7:tachara|7:tacharan|7:tachase|7:táchelo|6:tachándolas|6:tachándonos|6:táchame|5:tachad|5:tacharlos|5:tacharnos|5:tacharían|5:tachándola|5:tachándolos|4:tacharle|4:tachándole
 2335,Delia,prop,,2335:delia
 2335,fijación,n,,2202:fijación|133:fijaciones
@@ -10270,7 +10272,6 @@ count,spanish,pos,flags,usage
 1964,apañar,v,,207:apañaré|167:apaña|159:apañar|151:apañaremos|124:apañas|115:apañamos|87:apañármelas|76:apañó|57:apáñatelas|56:apañarás|52:apañará|51:apañaba|48:apañé|41:apañen|41:apañártelas|40:apañan|40:apañarse|39:apañando|39:apañe|38:apañarnos|29:apañarme|29:apañárnoslas|26:apañaron|25:apañaste|23:apañarte|20:apañarán|20:apáñate|19:apañaría|15:apañaréis|15:apáñeselas|14:apañes|13:apañaos|11:apañaban|10:apañáis|8:apañarlo|7:apañara|7:apañábamos|6:apañare|6:apañarían|5:apañaran|5:apañaríamos|5:apañarías|5:apañase|5:apañándose|4:apañemos|4:apañároslas
 1964,bach,none,NOUSAGE,1964:bach
 1964,efímero,adj,,820:efímero|719:efímera|225:efímeras|200:efímeros
-1964,lente,n,,1964:lente
 1964,rugir,v,,540:ruge|439:rugir|288:rugiendo|166:rugió|157:rugen|131:rugía|46:rugían|39:ruja|31:rugieron|16:rujan|15:ruges|14:rugiré|13:rujo|11:rugid|10:rugirá|9:rugiste|7:rugiera|7:rugí|7:rujas|6:rugirle|4:rugimos|4:rugirán|4:rugirás
 1963,algoritmo,n,,1377:algoritmo|586:algoritmos
 1963,bucear,v,,1082:bucear|305:buceando|155:bucea|80:buceado|57:buceaba|45:buceas|42:bucean|41:buceamos|23:buceé|22:buceó|17:bucee|13:buceaban|10:buceara|10:bucearon|10:bucearán|9:buceará|9:buceen|7:bucearemos|6:buceada|6:bucearé|6:bucees|4:bucead|4:buceábamos
@@ -11883,6 +11884,7 @@ count,spanish,pos,flags,usage
 1559,pelvis,n,,1559:pelvis
 1558,coop,n,,1542:coop|16:coops
 1558,diamond,none,NOUSAGE,1558:diamond
+1558,mu,n,,1558:mu
 1558,surfear,v,,860:surfear|260:surfeando|93:surfea|74:surfeo|59:surfeas|40:surfeado|31:surfeamos|29:surfeaba|27:surfean|11:surfearemos|10:surfeaste|9:surfeaban|9:surfee|7:surfearla|7:surfeó|6:surfearlas|6:surfearé|6:surfeé|5:surfearía|5:surfeábamos|4:surfeara
 1557,Benítez,prop,,1557:benítez
 1557,Ibáñez,prop,,1557:ibáñez
@@ -14552,6 +14554,7 @@ count,spanish,pos,flags,usage
 1109,giratorio,adj,,560:giratoria|302:giratorio|134:giratorias|113:giratorios
 1109,percusión,n,,975:percusión|134:percusiones
 1109,portaaviones,n,,1109:portaaviones
+1109,proyectada,n,,765:proyectada|344:proyectadas
 1108,Casablanca,prop,,1108:casablanca
 1108,autenticar,v,,504:autentico|322:autentica|57:autenticar|49:autenticas|45:autenticada|45:autenticado|15:autenticadas|14:autenticó|13:autenticando|9:autenticados|7:autentique|6:autenticarlo|5:autenticarla|5:autentiqué|4:autenticamos|4:autenticaron|4:autentíquelo
 1108,pulpa,n,,1093:pulpa|15:pulpas
@@ -14815,7 +14818,6 @@ count,spanish,pos,flags,usage
 1079,estéreo,n,,970:estéreo|109:estéreos
 1079,leguina,none,NOUSAGE,1079:leguina
 1079,lonnie,none,NOUSAGE,1079:lonnie
-1079,manzanar,n,,1050:manzanares|29:manzanar
 1079,qué-,none,NOUSAGE,1079:qué-
 1079,resfriar,v,,189:resfriar|106:resfriarte|101:resfriarse|78:resfríes|77:resfriarás|71:resfriando|64:resfría|59:resfrió|53:resfríe|52:resfriarme|48:resfrié|34:resfrías|33:resfriará|28:resfrían|26:resfriaste|12:resfriara|10:resfriaba|10:resfríen|7:resfriaré|6:resfriarán|6:resfriándome|5:resfriamos|4:resfriaras
 1079,retumbar,v,,267:retumba|201:retumbar|122:retumbando|113:retumbó|103:retumbaba|90:retumban|61:retumbaban|43:retumbe|40:retumbaron|14:retumben|9:retumbado|6:retumbara|6:retumbará|4:retumbes
@@ -15082,6 +15084,7 @@ count,spanish,pos,flags,usage
 1051,tácito,adj,,620:tácito|346:tácita|44:tácitas|41:tácitos
 1051,umbilical,adj,,996:umbilical|55:umbilicales
 1050,Ares,prop,,1050:ares
+1050,Manzanares,prop,,1050:manzanares
 1050,aspar,v,,812:aspen|119:aspe|89:aspar|12:aspado|7:aspala|6:aspada|5:aspo
 1050,barandilla,n,,897:barandilla|153:barandillas
 1050,bicarbonato,n,,1035:bicarbonato|15:bicarbonatos
@@ -15855,6 +15858,7 @@ count,spanish,pos,flags,usage
 965,atontado,adj,,590:atontado|239:atontada|120:atontados|16:atontadas
 965,costal,n,,638:costal|327:costales
 965,droide,n,,535:droides|430:droide
+965,glas,n,,866:glass|99:glas
 965,inframundo,n,,965:inframundo
 965,quereis,none,NOUSAGE,965:quereis
 965,sabiamente,adv,,965:sabiamente
@@ -16879,7 +16883,6 @@ count,spanish,pos,flags,usage
 866,caliza,n,,610:caliza|256:calizas
 866,carlisle,none,NOUSAGE,866:carlisle
 866,florista,n,,720:florista|146:floristas
-866,glass,none,NOUSAGE,866:glass
 866,loft,n,,805:loft|61:lofts
 866,puerro,n,,460:puerros|406:puerro
 866,ronny,none,NOUSAGE,866:ronny
@@ -17352,7 +17355,6 @@ count,spanish,pos,flags,usage
 824,adulterar,v,,200:adulterado|154:adulterada|109:adulterar|65:adultera|63:adulteradas|56:adulterados|44:adulteró|43:adultero|17:adulteran|14:adulterando|13:adulteraron|10:adulteraste|8:adulteras|8:adulteré|7:adultere|5:adulteramos|4:adulteraban|4:adulteren
 824,anagrama,n,,697:anagrama|127:anagramas
 824,beat,none,NOUSAGE,824:beat
-824,bolo,n,,824:bolo
 824,confesionario,n,,731:confesionario|46:confesonario|39:confesionarios|8:confesonarios
 824,ebullición,n,,824:ebullición
 824,radicalismo,n,,791:radicalismo|33:radicalismos
@@ -17410,6 +17412,7 @@ count,spanish,pos,flags,usage
 820,descapotable,n,,752:descapotable|68:descapotables
 820,pantufla,n,,746:pantuflas|70:pantufla|4:pantuflos
 820,pretty,none,NOUSAGE,820:pretty
+820,rd,none,NOUSAGE,820:rd
 820,reconquista,n,,815:reconquista|5:reconquistas
 820,ronco,n,DUPLICATE,646:ronco|174:roncos
 820,santiamén,n,,820:santiamén
@@ -17456,6 +17459,7 @@ count,spanish,pos,flags,usage
 816,cremoso,adj,,400:cremoso|312:cremosa|56:cremosos|48:cremosas
 816,desprestigiar,v,,258:desprestigiar|141:desprestigiado|90:desprestigiada|54:desprestigia|34:desprestigian|33:desprestigiados|27:desprestigiarlo|24:desprestigiando|24:desprestigiarme|15:desprestigiarla|14:desprestigiarnos|14:desprestigiarse|13:desprestigiaría|13:desprestigió|10:desprestigie|9:desprestigiadas|8:desprestigiaba|7:desprestigiarlos|6:desprestigiará|5:desprestigiaban|5:desprestigiarte|4:desprestigiara|4:desprestigias|4:desprestigiándose
 816,desvirtuar,v,,201:desvirtuar|105:desvirtúa|100:desvirtuado|58:desvirtúan|55:desvirtuando|52:desvirtuada|39:desvirtuó|35:desvirtúe|27:desvirtuadas|19:desvirtuados|18:desvirtúen|16:desvirtuaría|14:desvirtuarse|13:desvirtuarlo|13:desvirtuaron|10:desvirtuaba|8:desvirtuaban|8:desvirtuarla|7:desvirtuara|5:desvirtuará|5:desvirtuarían|4:desvirtuarlos|4:desvirtuándose
+816,estad,none,NOUSAGE,816:estad
 816,extravagancia,n,,502:extravagancia|314:extravagancias
 816,heller,none,NOUSAGE,816:heller
 816,layla,none,NOUSAGE,816:layla
@@ -18171,6 +18175,7 @@ count,spanish,pos,flags,usage
 764,priístas,none,NOUSAGE,764:priístas
 764,rematado,adj,,326:rematado|213:rematada|137:rematados|88:rematadas
 764,retórico,adj,,553:retórico|211:retóricos
+764,salvo,adj,DUPLICATE,764:salvos
 764,tiny,none,NOUSAGE,764:tiny
 764,vds.,none,NOUSAGE,764:vds.
 764,walton,none,NOUSAGE,764:walton
@@ -18778,7 +18783,7 @@ count,spanish,pos,flags,usage
 723,fisgonear,v,,316:fisgoneando|286:fisgonear|26:fisgonea|16:fisgoneaba|13:fisgoneado|10:fisgonean|9:fisgonee|8:fisgoneas|8:fisgoneen|7:fisgoneaste|7:fisgonees|6:fisgoneé|6:fisgoneó|5:fisgonearé
 723,incomprendido,adj,,429:incomprendido|164:incomprendida|95:incomprendidos|35:incomprendidas
 723,infructuoso,adj,,236:infructuosa|184:infructuoso|182:infructuosos|121:infructuosas
-723,madre,n,,723:mare
+723,mare,n,,723:mare
 723,pr,conj,,723:pr
 723,redirigir,v,,241:redirigir|91:redirigido|60:redirigiendo|51:redirige|49:redirija|29:redirigida|26:redirijan|25:redirigidos|21:redirigí|20:redirigió|19:redirigirlo|17:redirijo|15:redirigirla|14:redirigimos|11:redirigen|7:redirigidas|6:redirigiré|5:redirigirán|4:redirigirá|4:redirigiéndola|4:redirijamos|4:redirígelo
 723,ruthie,none,NOUSAGE,723:ruthie
@@ -19914,7 +19919,6 @@ count,spanish,pos,flags,usage
 648,dengue,n,,616:dengue|32:dengues
 648,dethklok,none,NOUSAGE,648:dethklok
 648,flamenco,adj,DUPLICATE,544:flamenca|104:flamencas
-648,galeno,n,,471:galeno|177:galenos
 648,irrevocable,adj,,594:irrevocable|54:irrevocables
 648,islote,n,,326:islote|322:islotes
 648,minorista,adj,,324:minorista|324:minoristas
@@ -20479,7 +20483,6 @@ count,spanish,pos,flags,usage
 614,things,none,NOUSAGE,614:things
 614,tuttle,none,NOUSAGE,614:tuttle
 614,viso,n,,416:visos|198:viso
-613,HP,n,,606:hp|7:hps
 613,amarre,n,,448:amarre|165:amarres
 613,avezar,v,,588:aveces|18:vece|7:vezo
 613,blasfemar,v,,211:blasfemar|115:blasfemes|80:blasfemando|60:blasfemado|44:blasfeme|27:blasfemaba|25:blasfemó|21:blasfeman|9:blasfemaban|7:blasfemen|5:blasfemáis|5:blasfemé|4:blasfemaste
@@ -20618,6 +20621,7 @@ count,spanish,pos,flags,usage
 607,rommie,none,NOUSAGE,607:rommie
 607,rubens,none,NOUSAGE,607:rubens
 606,Florencio,prop,,606:florencio
+606,HP,n,,606:hp
 606,Judea,prop,,606:judea
 606,alerón,n,,359:alerones|247:alerón
 606,almíbar,n,,589:almíbar|17:almíbares
@@ -21636,6 +21640,7 @@ count,spanish,pos,flags,usage
 556,anticorrupción,adj,,556:anticorrupción
 556,barack,none,NOUSAGE,556:barack
 556,bri,none,NOUSAGE,556:bri
+556,contrarrevolucionario,adj,,225:contrarrevolucionarios|118:contrarrevolucionario|112:contrarrevolucionaria|91:contrarrevolucionarias|10:contrarevolucionario
 556,convidar,v,,83:convidar|77:convida|72:convidó|54:convido|34:convidas|24:convidan|20:convidaba|20:convidaron|20:convidarte|18:convidarme|18:convidé|18:convídame|15:convidando|11:convidaban|10:convidamos|9:convidarla|8:convide|8:convides|7:convidarle|7:convidaría|6:convidara|6:convidarles|6:convidaré|5:convidarlos
 556,deke,none,NOUSAGE,556:deke
 556,estacionario,adj,,251:estacionario|181:estacionaria|64:estacionarias|60:estacionarios
@@ -21821,7 +21826,6 @@ count,spanish,pos,flags,usage
 547,vietcong,none,NOUSAGE,547:vietcong
 546,Sahagún,prop,,546:sahagún
 546,claustrofóbico,adj,,325:claustrofóbico|178:claustrofóbica|32:claustrofóbicos|11:claustrofóbicas
-546,contrarrevolucionario,adj,,225:contrarrevolucionarios|118:contrarrevolucionario|112:contrarrevolucionaria|91:contrarrevolucionarias
 546,depurado,adj,,221:depurado|196:depurada|65:depuradas|64:depurados
 546,eso-,none,NOUSAGE,546:eso-
 546,harmony,none,NOUSAGE,546:harmony
@@ -23543,6 +23547,7 @@ count,spanish,pos,flags,usage
 472,wolff,none,NOUSAGE,472:wolff
 472,zulú,adj,,331:zulú|134:zulúes|7:zulús
 471,Córcega,prop,,471:córcega
+471,Galeno,prop,,471:galeno
 471,army,none,NOUSAGE,471:army
 471,association,none,NOUSAGE,471:association
 471,chistar,v,,256:chista|141:chistar|29:chistó|11:chistando|10:chistan|8:chistaba|7:chisté|5:chistaban|4:chistas
